@@ -10,7 +10,7 @@ const Page = () => {
           Isme sirf Home, About, aur Contact pages hain — koi extra package nahi.
         </p>
         <div className="flex gap-3">
-          <a href="/about" className="inline-flex items-center rounded-md bg-green-600 px-4 py-2 text-white hover:bg-pink-700">
+          <a href="/about" className="inline-flex items-center rounded-md bg-green-600 px-4 py-2 text-purple hover:bg-pink-700">
             Learn More
           </a>
           <a href="/contact" className="inline-flex items-center rounded-md border px-4 py-2 hover:bg-red-50">
